@@ -1,0 +1,252 @@
+/*basic css*/ 
+*{
+     margin: 0; 
+     padding: 0; 
+     box-sizing: border-box; 
+}  
+ html{ 
+    scroll-behavior: smooth;
+ }
+ 
+body {
+
+        font-family: 'Poppins', sans-serif; 
+        background:white;  
+        transition: all 0.3s ease;
+    
+} 
+ 
+ /*desktop-nav*/
+nav, .nav-links {
+    display: flex;
+
+
+}  
+
+ nav{ 
+     display: flex; 
+     height: 17vh; 
+     justify-content: space-around;
+      align-items: center;
+
+ } 
+  .nav-links{ 
+    display: flex; 
+      gap: 1.5rem; 
+      font-size: 1.5rem; 
+list-style: none; 
+text-decoration: none;
+ 
+  }  
+     
+ 
+ .nav-links a{ 
+    text-decoration: none; 
+    color:midnightblue;  
+    font-size:2rem  ; 
+    
+     
+  } 
+   .nav-links a:hover{
+     text-decoration: underline; 
+     text-underline-offset: 1rem; 
+     color:grey;
+      transition: all 300ms ease;
+    transform: translateY(-5px);
+      
+   }
+
+    .logo{ 
+        font-size:2rem ; 
+         font-weight: 800;         
+
+    } 
+/*mobile navigation */
+ 
+     .hamburger-nav{ 
+        display: none;
+     } 
+      .hamburger-menu{ 
+        position: relative;
+         display: inline-block;
+          
+      } 
+       
+      .hamburger-icon{ 
+    display: flex; 
+     flex-direction:column ;
+      justify-content: space-between;
+       height: 24px; 
+       width: 30px; 
+        cursor: pointer;
+      }  
+      .hamburger-icon span{
+         width: 100%; 
+         height: 1px; 
+         background-color: black; 
+         transition: all 0.3s ease-in-out;
+
+      }
+        .menu-links{
+             position: absolute;
+             right: 0;
+             top: 100%;
+              background-color: white;
+               max-height: 0;
+overflow: hidden;
+padding-top: 12px ;
+ transition: all 0.3s ease-in-out; 
+} 
+
+ /*functioning of hamburger menu*/
+  .menu-links a{ 
+    display: block;
+padding: 10px; 
+text-align:center;
+ font-size: 1.5rem;
+  color: black; 
+   text-decoration: none; 
+   transition:all 0.3 ease-in-out;
+
+
+} 
+ .menu-links li{ 
+    list-style: none;
+     
+ }
+  .menu-links.open{ 
+    max-height: 300px;
+    
+  }
+   .hamburger-icon.open span:first-child{
+     transform: rotate(45deg) translate(10px, 5px);
+     transition: all 0.3s ease-in-out;
+   }
+   .hamburger-icon.open span:nth-child(2){ 
+    opacity: 0;
+   }
+   .hamburger-icon.open span:last-child{
+     transform: rotate(-45deg) translate(10px , -5px);
+     transition: all 0.3s ease-in-out;
+   }
+    .hamburger-icon span:first-child{ 
+        transform: none;
+    }
+    .hamburger-icon span:nth-child(2){ 
+        opacity:1 ;
+    }
+    .hamburger-icon span:last-child{ 
+        transform: none;
+    }
+    /*HERO SECTION*/
+     section { 
+       padding: 0;
+       height: 100vh;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       width: 100%;
+       box-sizing: border-box;
+     }
+      .home{ 
+        display: flex;
+      } 
+
+      
+     #profile { 
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       gap: 4rem;
+       max-width: 1200px;
+       height: 80vh;
+       margin: 0 auto;
+       padding: 2rem;
+       flex-wrap: wrap;
+     }
+   
+      .section-pic-1 { 
+        flex: 0 0 400px;
+        height: 400px;
+        width: 400px;
+        border-radius: 50%;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        margin: auto 0;
+      }
+      .section-pic-1 img { 
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      
+.section-text-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 400px;
+  align-items: flex-start;
+}
+
+.section-text-container h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.section-text-container p { 
+  font-size: 1.3rem;
+  color: #666;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0;
+}
+ 
+                         
+                          
+
+.button-container{ 
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.button-1, .button-2 {
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  min-width: 200px;
+}
+
+.button-1 {
+  background-color: midnightblue;
+  color: white;
+}
+
+.button-1:hover {
+  background-color: #191970;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(25, 25, 112, 0.4);
+}
+
+.button-2 {
+  background-color: transparent;
+  color: midnightblue;
+  border: 2px solid midnightblue;
+}
+
+.button-2:hover {
+  background-color: midnightblue;
+  color: white;
+}
+     
+      
