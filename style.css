@@ -11,7 +11,9 @@
 body {
 
         font-family: 'Poppins', sans-serif; 
-        background:white;  
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+         color: #333;
+          line-height: 1.6;
         transition: all 0.3s ease;
     
 } 
@@ -140,20 +142,23 @@ text-align:center;
     }
     /*HERO SECTION*/
      section { 
-       padding: 0;
-       height: 100vh;
-       display: flex;
-       align-items: center;
-       justify-content: center;
-       width: 100%;
-       box-sizing: border-box;
-     }
-      .home{ 
+      display: flex;
+       max-height: fit-content;
+        height: 100svh;
+         gap: 2rem;
+          width:100%;
+           align-items: center;
+            padding: 0;
+        box-sizing: border-box;
+         justify-content: center;
+           
+        }
+                .home{ 
         display: flex;
       } 
 
       
-     #profile { 
+     .profile { 
        display: flex;
        align-items: center;
        justify-content: center;
@@ -191,17 +196,17 @@ text-align:center;
 }
 
 .section-text-container h1 {
-  font-size: 3rem;
+  font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.1;
   margin: 0;
 }
 
 .section-text-container p { 
-  font-size: 1.3rem;
+  font-size: 1.4rem;
   color: #666;
   line-height: 1.6;
-  max-width: 500px;
+  max-width: 550px;
   margin: 0;
 }
  
@@ -248,5 +253,7 @@ text-align:center;
   background-color: midnightblue;
   color: white;
 }
-     
+      
+/*about section*/
+ 
       
