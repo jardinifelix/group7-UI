@@ -109,16 +109,12 @@ text-align:center;
   color: black; 
    text-decoration: none; 
    transition:all 0.3 ease-in-out;
-
-
 } 
  .menu-links li{ 
-    list-style: none;
-     
+    list-style: none;    
  }
   .menu-links.open{ 
-    max-height: 300px;
-    
+    max-height: 300px; 
   }
    .hamburger-icon.open span:first-child{
      transform: rotate(45deg) translate(10px, 5px);
@@ -156,8 +152,6 @@ text-align:center;
                 .home{ 
         display: flex;
       } 
-
-      
      .profile { 
        display: flex;
        align-items: center;
@@ -169,8 +163,7 @@ text-align:center;
        padding: 2rem;
        flex-wrap: wrap;
      }
-   
-      .section-pic-1 { 
+     .section-pic-1 { 
         flex: 0 0 400px;
         height: 400px;
         width: 400px;
@@ -184,8 +177,6 @@ text-align:center;
         height: 100%;
         object-fit: cover;
       }
-
-      
 .section-text-container {
   flex: 1;
   display: flex;
@@ -194,14 +185,12 @@ text-align:center;
   min-width: 400px;
   align-items: flex-start;
 }
-
 .section-text-container h1 {
   font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.1;
   margin: 0;
 }
-
 .section-text-container p { 
   font-size: 1.4rem;
   color: #666;
@@ -209,17 +198,12 @@ text-align:center;
   max-width: 550px;
   margin: 0;
 }
- 
-                         
-                          
-
 .button-container{ 
   display: flex;
   gap: 1rem;
   margin-top: 2rem;
   width: 100%;
 }
-
 .button-1, .button-2 {
   padding: 1rem 2.5rem;
   font-size: 1.2rem;
@@ -231,29 +215,111 @@ text-align:center;
   font-weight: 600;
   min-width: 200px;
 }
-
 .button-1 {
   background-color: midnightblue;
   color: white;
 }
-
 .button-1:hover {
   background-color: #191970;
   transform: translateY(-3px);
   box-shadow: 0 5px 15px rgba(25, 25, 112, 0.4);
 }
-
 .button-2 {
   background-color: transparent;
   color: midnightblue;
   border: 2px solid midnightblue;
 }
-
 .button-2:hover {
   background-color: midnightblue;
   color: white;
-}
-      
+}     
 /*about section*/
- 
+ header{ 
+  display: flex; 
+   flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+    gap: 1rem;
+     text-align: center;
+      max-width: 800px;
+       margin: 0 auto;
+        padding: 2rem; 
+        text-align: center;
+        }
+header  h2 {
+   display: inline-block; 
+   font-size:1.5rem ;
+    font-weight: 600; 
+    color: midnightblue;
+     margin-bottom: 1rem;
+      font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+}  
+header p{ 
+    font-size: 1.2rem;
+     color: #666;
+      line-height: 1.6;
+       max-width: 600px;
+        margin: 0;
+}
+#about{ 
+  display: flex;
+   align-items: center; 
+   justify-content: center; 
+   gap: 2rem ;
+    max-width: 1200px;
+    flex-wrap: wrap;
+     height: 80vh;
+  margin: 0 auto;
+  padding: 2rem;
+}
+ .group-members{ 
+  display: flex; 
+  padding: 6rem;
+  overflow-x: auto;
+  border-radius: 2px; 
+  border-color: midnightblue;
+  border-width: 1px;
+  border-style: solid; 
+  margin: 0 auto;
+  }  
+  .group-members::-webkit-scrollbar {
+     display: none;
+  }
+  .team-carrousel{ 
+  gap: 2rem; 
+    display: flex; 
+     
+   animation: spin  10s linear infinite ;
+   padding-right: 1em;  
+} 
+.card{ 
+  text-align: center; 
+  padding: 2rem; 
+  background-color: white;
+   border-radius: 10px; 
+   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    min-width: 150px;
+     flex: 0 0 auto;
+      transition: transform 0.3s ease;
+       padding:5rem ;
+}
+
+/*sliding effect for cards*/ 
+@keyframes spin {
+   from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  
+}
+.card img{ 
+  width: 100px; 
+   height: 100px; 
+    border-radius: 50%;
+     object-fit: cover;
+      margin-bottom: 1rem; 
+      background-color: midnightblue; 
+
       
+} 
